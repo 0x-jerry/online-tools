@@ -66,6 +66,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/merge-light-dark/': RouteRecordInfo<
+      '/merge-light-dark/',
+      '/merge-light-dark',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/mermaid/': RouteRecordInfo<
       '/mermaid/',
       '/mermaid',
@@ -135,6 +142,14 @@ declare module 'vue-router/auto-routes' {
     'src/pages/markdown/index.vue': {
       routes:
         | '/markdown/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/merge-light-dark/index.vue': {
+      routes:
+        | '/merge-light-dark/'
       views:
         | never
       pathParamNames:

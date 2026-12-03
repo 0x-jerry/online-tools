@@ -56,6 +56,11 @@ export const allTools: ToolManifest[] = [
     route: '/comfyui-metadata',
     icon: 'i-carbon:image-search',
   },
+  {
+    name: 'Merge Light/Dark Images',
+    route: '/merge-light-dark',
+    icon: 'i-carbon:contrast',
+  },
 ]
 
 allTools.forEach((item, idx) => {
