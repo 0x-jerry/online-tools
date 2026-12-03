@@ -1,0 +1,1 @@
+import{b as e,f as t,t as n,u as r}from"./index-BJTTFJnK.js";var i={},a={class:`px-2`};function o(n,i){return e(),t(`div`,a,[...i[0]||=[r(`h1`,null,`Welcome to Online Tools!`,-1)]])}var s=n(i,[[`render`,o]]);export{s as default};

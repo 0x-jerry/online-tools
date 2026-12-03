@@ -1,0 +1,1 @@
+import{r as e}from"./index-BJTTFJnK.js";import{r as t}from"./dist-BPFv-eqH.js";function n(n,r){let i=`tool-state:${e().path}:${r??``}`;return t(i,n)}export{n as t};
