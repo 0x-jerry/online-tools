@@ -139,12 +139,7 @@ const needsNamespace = () => version.value === 'v3' || version.value === 'v5'
         />
       </div>
 
-      <button
-        class="w-full px-4 py-1.5 bg-blue-5 text-white rounded text-sm hover:bg-blue-6 active:bg-blue-7"
-        @click="generate"
-      >
-        Generate
-      </button>
+      <button class="generate-btn" @click="generate">Generate</button>
     </div>
 
     <div class="flex-1 overflow-auto p-4">
@@ -175,4 +170,17 @@ const needsNamespace = () => version.value === 'v3' || version.value === 'v5'
   </div>
 </template>
 
-<style lang="less" scoped></style>
+<style lang="less" scoped>
+.generate-btn {
+  --uno: flex items-center justify-center w-full px-2 py-2 rounded;
+  --uno: bg-blue-5 c-white border-0 cursor-pointer text-sm;
+
+  &:hover {
+    --uno: bg-blue-6;
+  }
+
+  &:active {
+    --uno: bg-blue-7;
+  }
+}
+</style>
